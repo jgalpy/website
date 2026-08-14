@@ -1,0 +1,89 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: 700 34px 'Segoe UI', sans-serif; fill: #1b1b1b; }
+      .subtitle { font: 500 17px 'Segoe UI', sans-serif; fill: #4b5563; }
+      .box-label { font: 700 24px 'Segoe UI', sans-serif; fill: #1f2937; }
+      .node-text { font: 600 14px 'Segoe UI', sans-serif; fill: #374151; }
+      .arrow-text { font: 600 12px 'Segoe UI', sans-serif; fill: #374151; }
+      .basic { fill: #f3f4f6; stroke: #1f2937; stroke-width: 1.5; }
+      .primary { fill: #e7f7ef; stroke: #1f2937; stroke-width: 1.5; }
+      .secondary { fill: #eef2ff; stroke: #1f2937; stroke-width: 1.5; }
+      .tertiary { fill: #fff7ed; stroke: #1f2937; stroke-width: 1.5; }
+      .thin { stroke: #1f2937; stroke-width: 2; fill: none; }
+      .dotted { stroke: #3b82f6; stroke-width: 2; stroke-dasharray: 7 7; fill: none; }
+      .double { stroke: #1f2937; stroke-width: 2; fill: none; marker-start: url(#arrowStart); marker-end: url(#arrowEnd); }
+    </style>
+    <marker id="arrowStart" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M10 0L0 5L10 10V0Z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="0" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10V0Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="980" fill="#F9FAFB"/>
+
+  <g>
+    <rect x="90" y="100" width="1420" height="720" rx="18" fill="#F3F4F6" stroke="#1f2937" stroke-width="2"/>
+
+    <text x="130" y="150" class="title">WorkoutApp System Architecture</text>
+    <text x="130" y="178" class="subtitle">The iPhone app is the primary system coordinator; the watch syncs workout state into the phone before it is persisted and published</text>
+
+    <rect x="430" y="220" width="330" height="250" rx="14" class="basic"/>
+    <text x="470" y="272" class="box-label">iPhone App</text>
+    <text x="470" y="310" class="node-text">Workout creation</text>
+    <text x="470" y="338" class="node-text">Routine management</text>
+    <text x="470" y="366" class="node-text">Social actions</text>
+    <text x="470" y="394" class="node-text">Local-first writes</text>
+    <text x="470" y="422" class="node-text">Firestore sync</text>
+
+    <rect x="120" y="320" width="200" height="170" rx="12" class="basic"/>
+    <text x="156" y="372" class="box-label">Apple Watch</text>
+    <text x="156" y="404" class="node-text">Workout prompt</text>
+    <text x="156" y="432" class="node-text">Quick session data</text>
+    <text x="156" y="460" class="node-text">Sync to iPhone</text>
+
+    <rect x="870" y="220" width="250" height="250" rx="12" class="primary"/>
+    <text x="906" y="272" class="box-label">SwiftData</text>
+    <text x="906" y="310" class="node-text">Local workout history</text>
+    <text x="906" y="338" class="node-text">Routine state</text>
+    <text x="906" y="366" class="node-text">Offline-first persistence</text>
+    <text x="906" y="394" class="node-text">Immediate UI updates</text>
+
+    <rect x="1170" y="220" width="260" height="250" rx="12" class="secondary"/>
+    <text x="1208" y="272" class="box-label">Firestore</text>
+    <text x="1208" y="310" class="node-text">Users and profiles</text>
+    <text x="1208" y="338" class="node-text">Workouts</text>
+    <text x="1208" y="366" class="node-text">Likes, comments, follows</text>
+    <text x="1208" y="394" class="node-text">Friends feed data</text>
+
+    <rect x="645" y="560" width="360" height="200" rx="12" class="tertiary"/>
+    <text x="685" y="612" class="box-label">Firebase Cloud Functions</text>
+    <text x="685" y="648" class="node-text">onUserWorkoutCreated</text>
+    <text x="685" y="674" class="node-text">onWorkoutDeleted</text>
+    <text x="685" y="700" class="node-text">onFollowingDeleted</text>
+    <text x="685" y="726" class="node-text">Feed fan-out + cleanup</text>
+
+    <path d="M320 405H430" class="double"/>
+    <text x="360" y="385" class="arrow-text">Workout sync</text>
+
+    <path d="M760 345H870" class="thin" marker-end="url(#arrowEnd)"/>
+    <text x="780" y="328" class="arrow-text">save locally</text>
+
+    <path d="M760 390C840 390 840 390 870 390" class="thin" marker-end="url(#arrowEnd)"/>
+    <text x="785" y="412" class="arrow-text">sync</text>
+
+    <path d="M1300 470L1300 560" class="thin" marker-end="url(#arrowEnd)"/>
+    <text x="1317" y="520" class="arrow-text">backend trigger</text>
+
+    <path d="M1210 560C1210 520 1185 500 1115 500" class="thin" marker-end="url(#arrowEnd)"/>
+    <text x="1110" y="540" class="arrow-text">fan-out</text>
+
+    <path d="M1170 420C1085 420 1045 420 955 420" class="thin" marker-end="url(#arrowEnd)"/>
+    <text x="1012" y="404" class="arrow-text">friend activity</text>
+
+    <path d="M760 455C860 455 860 500 1005 500" class="dotted" marker-end="url(#arrowEnd)"/>
+    <text x="820" y="488" class="arrow-text">social state</text>
+  </g>
+</svg>

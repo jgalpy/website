@@ -88,7 +88,7 @@ const loadVisitorWelcome = async () => {
     const markerY = clamp(y, 2, 98);
 
     // Zoom map and move ping to center for a tighter location reveal.
-    const zoomPercent = 380;
+    const zoomPercent = 1000;
     const zoomRatio = zoomPercent / 100;
 
     // Compute the background position that places markerX/markerY under center (50%, 50%).
@@ -161,7 +161,7 @@ const loadVisitorWelcome = async () => {
     }
 
     setVisitorState({
-      message: `Welcome from ${locationLabel}!`,
+      message: `Hello to ${locationLabel}! 👋`,
       location: '',
       latitude: Number(data.latitude),
       longitude: Number(data.longitude),

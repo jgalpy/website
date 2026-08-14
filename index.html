@@ -15,10 +15,11 @@
   <!-- ===== Navigation ===== -->
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="container nav__inner">
-      <a href="#hero" class="nav__logo">dev<span>.</span></a>
+      <a href="#hero" class="nav__logo">Home</a>
       <ul class="nav__links">
         <li><a href="#about">About</a></li>
         <li><a href="#resume">Resume</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -37,10 +38,6 @@
             full-stack systems, internal platforms, and cloud tooling across
             Capital One and Amazon Web Services.
           </p>
-          <div class="hero__cta">
-            <a href="#resume" class="btn btn--primary">View Resume</a>
-            <a href="#contact" class="btn btn--outline">Get In Touch</a>
-          </div>
         </div>
 
         <aside class="visitor-card" aria-live="polite">
@@ -123,7 +120,7 @@
           </div>
           <div class="stat-card">
             <div class="stat-card__number">3+</div>
-            <div class="stat-card__label">Cities Lived In</div>
+            <div class="stat-card__label">Major Cities Lived In</div>
           </div>
         </div>
       </div>
@@ -233,33 +230,129 @@
                 <li>Built modular Angular web components for the Capital One home page and a dynamic data solution tied to an internal card API.</li>
               </ul>
             </div>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Computer Vision Engineer Intern</div>
-                <div class="resume-entry__date">Jan 2018 – Dec 2018</div>
-              </div>
-              <div class="resume-entry__subtitle">Radiant Solutions</div>
-              <ul class="resume-entry__bullets">
-                <li>Developed computer vision algorithms for autonomous tracking missions on a DJI Matrice 600.</li>
-                <li>Implemented OpenCV HOG and KCF features to detect and track a person on the onboard system.</li>
-              </ul>
-            </div>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Software Engineer Intern</div>
-                <div class="resume-entry__date">May 2018 – Aug 2018</div>
-              </div>
-              <div class="resume-entry__subtitle">Siemens</div>
-              <ul class="resume-entry__bullets">
-                <li>Built a web app front end to meet management needs using HTML, CSS, and Angular.</li>
-                <li>Connected the web app to Teamcenter and created interactive Tableau graphs of IoT data.</li>
-              </ul>
-            </div>
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Featured Build</p>
+        <h2 class="section-title">WorkoutApp <span>Project</span></h2>
+        <p class="projects__why">
+          I built WorkoutApp because existing fitness apps never gave me the
+          lift history depth I wanted, and I wanted a fun, social way to stay
+          competitive with friends who train.
+        </p>
+        <div class="projects__stack" aria-label="WorkoutApp tech stack">
+          <span class="project-tag">Swift</span>
+          <span class="project-tag">SwiftData</span>
+          <span class="project-tag">Firestore</span>
+          <span class="project-tag">Firebase Functions</span>
+          <span class="project-tag">Strava API</span>
+          <span class="project-tag">Deep Linking</span>
+        </div>
+      </div>
+
+      <h3 class="projects-subheading">Usage Stats</h3>
+      <div class="projects-stats" aria-label="WorkoutApp usage stats">
+        <div class="project-stat">
+          <div class="project-stat__number">864</div>
+          <div class="project-stat__label">Workouts Logged</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">15</div>
+          <div class="project-stat__label">Years of Cumulative Workout History Stored</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">6</div>
+          <div class="project-stat__label">Real Friend Downloads</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">4</div>
+          <div class="project-stat__label">Monthly Users</div>
+        </div>
+      </div>
+
+      <h3 class="projects-subheading">Tech Stats</h3>
+      <div class="projects-tech-stats" aria-label="WorkoutApp tech footprint stats">
+        <div class="project-stat">
+          <div class="project-stat__number">16</div>
+          <div class="project-stat__label">Firebase Cloud Functions</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">6</div>
+          <div class="project-stat__label">Core Stack Technologies</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">3</div>
+          <div class="project-stat__label">Data Layers (Local, Cloud, Functions)</div>
+        </div>
+        <div class="project-stat">
+          <div class="project-stat__number">2</div>
+          <div class="project-stat__label">Integration Surfaces (Strava, Deep Links)</div>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-card--summary">
+          <div class="project-card__header">
+            <div class="project-card__icon">💪</div>
+            <div class="project-card__links">
+              <span>iOS · Swift</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Summary</h3>
+          <p class="project-card__description">
+            WorkoutApp is a social fitness iOS app built for real-world
+            training consistency and social accountability.
+          </p>
+          <ul class="resume-entry__bullets">
+            <li>Create and manage custom workout routines.</li>
+            <li>Generate progressive-overload training plans built to adapt over time.</li>
+            <li>Log workouts set-by-set and track lift performance over time.</li>
+            <li>Use a dedicated Apple Watch app that works while away from iPhone.</li>
+            <li>Share workouts with friends through a social feed.</li>
+            <li>Compare progress with friends in a friendly, motivating way.</li>
+            <li>Support likes, comments, follows, and friend interactions.</li>
+          </ul>
+        </article>
+
+        <article class="project-card project-card--deep-dive">
+          <div class="project-card__header">
+            <div class="project-card__icon">🧠</div>
+            <div class="project-card__links">
+              <span>Architecture Deep Dive</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Technical Deep Dive</h3>
+          <p class="project-card__description">
+            WorkoutApp was designed as a full product experience, not just an
+            exercise logger. Local-first persistence is handled with SwiftData,
+            while Firestore stores social and cloud data. Firebase Cloud
+            Functions handle feed fan-out, workout deletion cleanup, and
+            follow-related consistency logic to keep user data reliable across
+            social interactions. The app also supports Strava sync, deep-link
+            navigation, and a dedicated Apple Watch experience that can operate
+            when users are away from their iPhone.
+          </p>
+          <ul class="resume-entry__bullets">
+            <li>Offline-first architecture using SwiftData for dependable local usage.</li>
+            <li>Firestore-backed cloud data model for social activity and workout state.</li>
+            <li>Cloud Functions for fan-out and data hygiene across followers and feeds.</li>
+            <li>Social product features: feed, follows, likes, comments, and workout sharing.</li>
+            <li>Product-minded reliability decisions to support real-world training consistency.</li>
+          </ul>
+
+          <div class="project-architecture">
+            <h4 class="project-architecture__title">Architecture Diagram</h4>
+            <p class="project-architecture__caption">Architectural diagram coming soon.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>

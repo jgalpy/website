@@ -1,0 +1,58 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="WorkoutApp architecture diagram">
+  <rect width="1200" height="620" fill="#0F172A"/>
+  <rect x="24" y="24" width="1152" height="572" rx="20" fill="#111827" stroke="#334155"/>
+
+  <text x="60" y="74" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">WorkoutApp Architecture</text>
+  <text x="60" y="104" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="16">Offline-first iOS client with cloud sync, social feed fan-out, and integration surfaces</text>
+
+  <rect x="70" y="170" width="260" height="170" rx="14" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="92" y="205" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">iOS App (Swift)</text>
+  <text x="92" y="233" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">UI, routines, logging, social feed</text>
+  <text x="92" y="256" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Deep links + background sync hooks</text>
+  <text x="92" y="279" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Friend interactions and sharing</text>
+
+  <rect x="70" y="390" width="260" height="150" rx="14" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="92" y="425" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">SwiftData (Local)</text>
+  <text x="92" y="453" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Offline-first workout history</text>
+  <text x="92" y="476" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Set-level tracking + edits</text>
+
+  <rect x="470" y="170" width="260" height="170" rx="14" fill="#1E293B" stroke="#818CF8"/>
+  <text x="492" y="205" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Firestore (Cloud)</text>
+  <text x="492" y="233" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Workouts, social graph, feed data</text>
+  <text x="492" y="256" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Likes, comments, follows</text>
+  <text x="492" y="279" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Cross-device sync + consistency</text>
+
+  <rect x="470" y="390" width="260" height="150" rx="14" fill="#1E293B" stroke="#818CF8"/>
+  <text x="492" y="425" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Cloud Functions</text>
+  <text x="492" y="453" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Feed fan-out</text>
+  <text x="492" y="476" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Deletion cleanup + follow integrity</text>
+
+  <rect x="870" y="170" width="260" height="170" rx="14" fill="#1E293B" stroke="#14B8A6"/>
+  <text x="892" y="205" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Strava Integration</text>
+  <text x="892" y="233" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Workout import + sync pathways</text>
+  <text x="892" y="256" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">External activity context</text>
+
+  <rect x="870" y="390" width="260" height="150" rx="14" fill="#1E293B" stroke="#14B8A6"/>
+  <text x="892" y="425" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">User Outcomes</text>
+  <text x="892" y="453" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Training consistency</text>
+  <text x="892" y="476" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="14">Social accountability + competition</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <line x1="330" y1="250" x2="470" y2="250" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="330" y1="460" x2="470" y2="460" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="600" y1="340" x2="600" y2="390" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="730" y1="250" x2="870" y2="250" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="730" y1="460" x2="870" y2="460" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="1000" y1="340" x2="1000" y2="390" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="350" y="240" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">sync</text>
+  <text x="350" y="450" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">offline writes</text>
+  <text x="615" y="370" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">triggers</text>
+  <text x="745" y="240" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">integration</text>
+  <text x="745" y="450" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="12">feed hygiene</text>
+</svg>
