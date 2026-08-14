@@ -18,7 +18,6 @@
       <a href="#hero" class="nav__logo">dev<span>.</span></a>
       <ul class="nav__links">
         <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#resume">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -29,17 +28,17 @@
   <section id="hero" class="hero">
     <div class="container">
       <div class="hero__content">
-        <p class="hero__eyebrow">Hello, world</p>
         <h1 class="hero__title">
-          I build things<br />for the <span class="highlight">web</span>.
+          Julian <span class="highlight">Galperin</span>
         </h1>
         <p class="hero__subtitle">
-          Full-stack developer passionate about crafting fast, accessible,
-          and beautifully designed digital experiences.
+          Software engineer in New York City with experience building reliable
+          full-stack systems, internal platforms, and cloud tooling across
+          Capital One and Amazon Web Services.
         </p>
         <div class="hero__cta">
-          <a href="#projects" class="btn btn--primary">View My Work</a>
-          <a href="#resume" class="btn btn--outline">Download Resume</a>
+          <a href="#resume" class="btn btn--primary">View Resume</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
         </div>
       </div>
     </div>
@@ -56,192 +55,59 @@
       <div class="about__grid">
         <div class="about__text">
           <p>
-            I'm a software developer who loves turning complex problems into simple,
-            elegant solutions. With a background spanning front-end and back-end
-            development, I build web applications that are both performant and a joy
-            to use.
+            I'm a software engineer based in New York City with experience building
+            full-stack systems, internal platforms, and web applications at
+            Capital One and Amazon Web Services. My work has spanned Java,
+            Python, TypeScript, React, Angular, and AWS.
           </p>
           <p>
-            When I'm not coding, you'll find me exploring open-source projects,
-            reading about system design, or hiking local trails.
+            I focus on solving high-leverage problems: automating manual work,
+            improving reliability, scaling internal tooling, and making complex
+            systems easier for engineers and business teams to use. I'm currently
+            at Capital One, and before that I worked on AWS contract tooling that
+            supported a large share of AWS revenue.
+          </p>
+          <p>
+            Outside of work, I enjoy running, lifting, and playing beach
+            volleyball.
           </p>
 
           <div class="about__skills">
             <h3>Technologies I work with</h3>
             <div class="skills-grid">
-              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
               <span class="skill-tag">TypeScript</span>
               <span class="skill-tag">React</span>
-              <span class="skill-tag">Node.js</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">PostgreSQL</span>
-              <span class="skill-tag">Docker</span>
-              <span class="skill-tag">Git</span>
-              <span class="skill-tag">REST APIs</span>
-              <span class="skill-tag">GraphQL</span>
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">CloudWatch</span>
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">C/C++</span>
+              <span class="skill-tag">Swift</span>
+              <span class="skill-tag">Firebase</span>
             </div>
           </div>
         </div>
 
         <div class="about__stats">
           <div class="stat-card">
-            <div class="stat-card__number">3+</div>
+            <div class="stat-card__number">7+</div>
             <div class="stat-card__label">Years of Experience</div>
           </div>
           <div class="stat-card">
-            <div class="stat-card__number">12+</div>
-            <div class="stat-card__label">Projects Completed</div>
+            <div class="stat-card__number">4</div>
+            <div class="stat-card__label">Companies Worked At</div>
           </div>
           <div class="stat-card">
-            <div class="stat-card__number">5+</div>
-            <div class="stat-card__label">Open-Source Contributions</div>
+            <div class="stat-card__number">1</div>
+            <div class="stat-card__label">AWS Certification</div>
           </div>
           <div class="stat-card">
-            <div class="stat-card__number">2</div>
-            <div class="stat-card__label">Degrees</div>
+            <div class="stat-card__number">60%</div>
+            <div class="stat-card__label">AWS Revenue Tool Coverage</div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Projects ===== -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">What I've Built</p>
-        <h2 class="section-title">Featured <span>Projects</span></h2>
-      </div>
-
-      <div class="projects-grid">
-
-        <!-- Project 1 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">🗂️</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for Task Manager">GitHub ↗</a>
-              <a href="#" aria-label="Live demo of Task Manager">Live ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">Task Manager App</h3>
-          <p class="project-card__description">
-            A full-stack productivity application with real-time collaboration,
-            drag-and-drop kanban boards, and team workspace support.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">React</span>
-            <span class="project-tag">Node.js</span>
-            <span class="project-tag">PostgreSQL</span>
-            <span class="project-tag">WebSockets</span>
-          </div>
-        </article>
-
-        <!-- Project 2 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">📊</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for Analytics Dashboard">GitHub ↗</a>
-              <a href="#" aria-label="Live demo of Analytics Dashboard">Live ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">Analytics Dashboard</h3>
-          <p class="project-card__description">
-            An interactive data-visualization platform that ingests CSV and JSON
-            data sources and renders live charts with filtering and export features.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">TypeScript</span>
-            <span class="project-tag">D3.js</span>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">FastAPI</span>
-          </div>
-        </article>
-
-        <!-- Project 3 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">🤖</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for CLI Tool">GitHub ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">Dev CLI Tool</h3>
-          <p class="project-card__description">
-            A command-line utility that scaffolds project boilerplates, manages
-            environment variables, and automates repetitive dev tasks.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">Python</span>
-            <span class="project-tag">Click</span>
-            <span class="project-tag">Docker</span>
-          </div>
-        </article>
-
-        <!-- Project 4 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">🛒</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for E-Commerce API">GitHub ↗</a>
-              <a href="#" aria-label="Live demo of E-Commerce API">Live ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">E-Commerce API</h3>
-          <p class="project-card__description">
-            A RESTful back-end service powering a shopping platform with JWT
-            authentication, Stripe payments, and inventory management.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">Node.js</span>
-            <span class="project-tag">Express</span>
-            <span class="project-tag">MongoDB</span>
-            <span class="project-tag">Stripe</span>
-          </div>
-        </article>
-
-        <!-- Project 5 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">🌐</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for Portfolio Website">GitHub ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">Portfolio Website</h3>
-          <p class="project-card__description">
-            This very site — a hand-crafted static portfolio with zero dependencies,
-            semantic HTML, and a responsive dark-mode design.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">HTML</span>
-            <span class="project-tag">CSS</span>
-            <span class="project-tag">JavaScript</span>
-          </div>
-        </article>
-
-        <!-- Project 6 -->
-        <article class="project-card">
-          <div class="project-card__header">
-            <div class="project-card__icon">📝</div>
-            <div class="project-card__links">
-              <a href="#" aria-label="GitHub repository for Markdown Blog">GitHub ↗</a>
-              <a href="#" aria-label="Live demo of Markdown Blog">Live ↗</a>
-            </div>
-          </div>
-          <h3 class="project-card__title">Markdown Blog Engine</h3>
-          <p class="project-card__description">
-            A lightweight static-site generator that converts Markdown files into
-            a fast, SEO-optimised blog with syntax highlighting and RSS feed.
-          </p>
-          <div class="project-card__tags">
-            <span class="project-tag">Go</span>
-            <span class="project-tag">Markdown</span>
-            <span class="project-tag">GitHub Actions</span>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
@@ -251,35 +117,27 @@
     <div class="container">
       <div class="section-header">
         <p class="section-eyebrow">My Background</p>
-        <h2 class="section-title">Résumé</h2>
+        <h2 class="section-title">Resume</h2>
       </div>
 
       <div class="resume-layout">
 
         <!-- Sidebar -->
         <aside>
-          <div class="resume__download">
-            <a href="resume.pdf" download class="btn btn--primary">⬇ Download PDF</a>
-          </div>
-
           <div class="resume-section">
             <h3>Contact</h3>
             <ul class="resume-contact-list">
               <li>
                 <span class="icon">✉</span>
-                <a href="mailto:hello@example.com">hello@example.com</a>
-              </li>
-              <li>
-                <span class="icon">🔗</span>
-                <a href="https://github.com/jgalpy" target="_blank" rel="noopener">github.com/jgalpy</a>
+                <a href="mailto:julian.galperin@gmail.com">julian.galperin@gmail.com</a>
               </li>
               <li>
                 <span class="icon">💼</span>
-                <a href="https://linkedin.com/in/jgalpy" target="_blank" rel="noopener">linkedin.com/in/jgalpy</a>
+                <a href="https://www.linkedin.com/in/julian-galperin/" target="_blank" rel="noopener">linkedin.com/in/julian-galperin</a>
               </li>
               <li>
                 <span class="icon">📍</span>
-                <span>San Francisco, CA</span>
+                <span>New York City, NY</span>
               </li>
             </ul>
           </div>
@@ -288,24 +146,29 @@
             <h3>Education</h3>
             <div class="resume-entry">
               <div class="resume-entry__header">
-                <div class="resume-entry__title">B.S. Computer Science</div>
-                <div class="resume-entry__date">2019–2023</div>
+                <div class="resume-entry__title">B.S.E. in Computer Science</div>
               </div>
-              <div class="resume-entry__subtitle">State University</div>
+              <div class="resume-entry__subtitle">University of Michigan, Ann Arbor</div>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry__title">AWS Solutions Architect Associate</div>
+              <div class="resume-entry__subtitle">Certification</div>
             </div>
           </div>
 
           <div class="resume-section">
             <h3>Skills</h3>
             <div class="skills-grid">
-              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
               <span class="skill-tag">TypeScript</span>
               <span class="skill-tag">React</span>
-              <span class="skill-tag">Node.js</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">SQL</span>
-              <span class="skill-tag">Docker</span>
-              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">C/C++</span>
+              <span class="skill-tag">Swift</span>
             </div>
           </div>
         </aside>
@@ -318,51 +181,62 @@
             <div class="resume-entry">
               <div class="resume-entry__header">
                 <div class="resume-entry__title">Software Engineer</div>
-                <div class="resume-entry__date">2023 – Present</div>
+                <div class="resume-entry__date">Oct 2024 – Present</div>
               </div>
-              <div class="resume-entry__subtitle">Acme Corp · Full-time</div>
+              <div class="resume-entry__subtitle">Capital One</div>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry__header">
+                <div class="resume-entry__title">Software Engineer</div>
+                <div class="resume-entry__date">Feb 2022 – Oct 2024</div>
+              </div>
+              <div class="resume-entry__subtitle">Amazon Web Services</div>
               <ul class="resume-entry__bullets">
-                <li>Built and maintained microservices handling 50k+ daily requests.</li>
-                <li>Reduced CI pipeline time by 40% through caching optimisations.</li>
-                <li>Led migration from REST to GraphQL across three product teams.</li>
+                <li>Designed and deployed full-stack features for an internal AWS contract tool supporting 60% of AWS revenue, saving sales teams 1000+ hours annually.</li>
+                <li>Identified 17 reliability and resilience improvements in the contract tooling backend, built the roadmap, influenced prioritization, and delegated execution across the team.</li>
+                <li>Designed a deployment procedure that reduced preparation time by 33% and lowered deployment risk, then helped other teams optimize seven more deployment workflows.</li>
+                <li>Proactively identified a data deficiency that could have led to incorrect AWS contracts and collaborated across teams to resolve it efficiently.</li>
+                <li>Created metrics, alarms, and dashboards in Amazon CloudWatch to speed up issue detection and support more data-driven engineering decisions.</li>
+                <li>Mentored two new hires and coached three teammates into the on-call rotation for faster, more reliable production response.</li>
               </ul>
             </div>
 
             <div class="resume-entry">
               <div class="resume-entry__header">
-                <div class="resume-entry__title">Front-End Developer Intern</div>
-                <div class="resume-entry__date">Summer 2022</div>
+                <div class="resume-entry__title">Software Engineer</div>
+                <div class="resume-entry__date">Aug 2019 – Jan 2022</div>
               </div>
-              <div class="resume-entry__subtitle">Startup Inc · Internship</div>
+              <div class="resume-entry__subtitle">Capital One</div>
               <ul class="resume-entry__bullets">
-                <li>Rebuilt landing page, improving Lighthouse score from 62 to 98.</li>
-                <li>Implemented responsive component library used across 5 products.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="resume-section">
-            <h3>Projects</h3>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Task Manager App</div>
-                <div class="resume-entry__date">2024</div>
-              </div>
-              <ul class="resume-entry__bullets">
-                <li>Real-time kanban board with WebSocket-powered collaboration.</li>
-                <li>Deployed on AWS with zero-downtime rolling updates.</li>
+                <li>Designed and implemented failover automation for specific applications and AWS dependencies, reducing non-database failover times by 35%.</li>
+                <li>Built a multithreaded script using REST APIs that increased throughput from 3.6k to 432k API calls per hour for internal system accuracy testing.</li>
+                <li>Designed and built an AWS Lambda integration with the Adobe Target API to automate A/B test creation, saving 120+ developer hours per year.</li>
+                <li>Built modular Angular web components for the Capital One home page and a dynamic data solution tied to an internal card API.</li>
               </ul>
             </div>
 
             <div class="resume-entry">
               <div class="resume-entry__header">
-                <div class="resume-entry__title">Analytics Dashboard</div>
-                <div class="resume-entry__date">2023</div>
+                <div class="resume-entry__title">Computer Vision Engineer Intern</div>
+                <div class="resume-entry__date">Jan 2018 – Dec 2018</div>
               </div>
+              <div class="resume-entry__subtitle">Radiant Solutions</div>
               <ul class="resume-entry__bullets">
-                <li>Processes and visualises datasets up to 100k rows in-browser.</li>
-                <li>Supports CSV, JSON, and SQL data-source connectors.</li>
+                <li>Developed computer vision algorithms for autonomous tracking missions on a DJI Matrice 600.</li>
+                <li>Implemented OpenCV HOG and KCF features to detect and track a person on the onboard system.</li>
+              </ul>
+            </div>
+
+            <div class="resume-entry">
+              <div class="resume-entry__header">
+                <div class="resume-entry__title">Software Engineer Intern</div>
+                <div class="resume-entry__date">May 2018 – Aug 2018</div>
+              </div>
+              <div class="resume-entry__subtitle">Siemens</div>
+              <ul class="resume-entry__bullets">
+                <li>Built a web app front end to meet management needs using HTML, CSS, and Angular.</li>
+                <li>Connected the web app to Teamcenter and created interactive Tableau graphs of IoT data.</li>
               </ul>
             </div>
           </div>
@@ -383,40 +257,17 @@
       <div class="contact__grid">
         <div class="contact__info">
           <p>
-            I'm currently open to new opportunities. Whether you have a project
-            in mind, a question, or just want to say hi — my inbox is always open.
+            If you'd like to connect about engineering, product ideas, or my
+            experience across Capital One and AWS, feel free to reach out by
+            email or LinkedIn.
           </p>
           <div class="contact__links">
-            <a href="mailto:hello@example.com" class="contact__link">
-              <span class="icon">✉</span> hello@example.com
+            <a href="mailto:julian.galperin@gmail.com" class="contact__link">
+              <span class="icon">✉</span> julian.galperin@gmail.com
             </a>
-            <a href="https://github.com/jgalpy" target="_blank" rel="noopener" class="contact__link">
-              <span class="icon">🔗</span> github.com/jgalpy
+            <a href="https://www.linkedin.com/in/julian-galperin/" target="_blank" rel="noopener" class="contact__link">
+              <span class="icon">💼</span> linkedin.com/in/julian-galperin
             </a>
-            <a href="https://linkedin.com/in/jgalpy" target="_blank" rel="noopener" class="contact__link">
-              <span class="icon">💼</span> linkedin.com/in/jgalpy
-            </a>
-          </div>
-        </div>
-
-        <div>
-          <form id="contact-form" class="contact-form">
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary">Send Message →</button>
-          </form>
-          <div id="form-success" class="form-success" role="status" aria-live="polite">
-            <span>✓</span> Message sent! I'll get back to you soon.
           </div>
         </div>
       </div>
@@ -426,7 +277,7 @@
   <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="container">
-      <p>Designed &amp; built by <strong>jgalpy</strong> · <span id="year"></span></p>
+      <p>Designed &amp; built by <strong>Julian Galperin</strong> · <span id="year"></span></p>
     </div>
   </footer>
 

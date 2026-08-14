@@ -16,30 +16,3 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
-
-// Contact form handler
-const form = document.getElementById('contact-form');
-const formSuccess = document.getElementById('form-success');
-
-if (form && formSuccess) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    const name = form.querySelector('#name');
-    const email = form.querySelector('#email');
-    const message = form.querySelector('#message');
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (!name.value.trim() || !email.value.trim() || !message.value.trim()) {
-      alert('Please fill in all fields.');
-      return;
-    }
-    if (!emailPattern.test(email.value.trim())) {
-      alert('Please enter a valid email address.');
-      return;
-    }
-
-    form.style.display = 'none';
-    formSuccess.style.display = 'flex';
-  });
-}

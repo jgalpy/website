@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A personal website showcasing projects and résumé, built with plain HTML, CSS, and JavaScript — no build tools or frameworks required.
+A personal website showcasing projects and resume, built with plain HTML, CSS, and JavaScript — no build tools or frameworks required.
 
 ## Structure
 
@@ -8,7 +8,7 @@ A personal website showcasing projects and résumé, built with plain HTML, CSS,
 index.html   – Main page (hero, about, projects, resume, contact)
 styles.css   – All styles (responsive, dark-mode)
 script.js    – Active nav highlighting + contact form handler
-resume.pdf   – (Optional) downloadable résumé
+resume.pdf   – (Optional) downloadable resume
 ```
 
 ## Running locally
