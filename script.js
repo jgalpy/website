@@ -52,20 +52,31 @@ const trackContactClicks = () => {
 const analyticsEnabled = initAnalytics();
 
 const loadVisitorWelcome = async () => {
+  const globeEl = document.getElementById('visitor-globe');
+  const mapEl = document.getElementById('visitor-map');
   const messageEl = document.getElementById('visitor-message');
   const locationEl = document.getElementById('visitor-location');
   const markerEl = document.getElementById('visitor-marker');
 
-  if (!messageEl || !locationEl || !markerEl) {
+  if (!globeEl || !mapEl || !messageEl || !locationEl || !markerEl) {
     return;
   }
+
+  let markerRevealTimer;
 
   const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
 
   const setLocationMarker = (latitude, longitude) => {
+    clearTimeout(markerRevealTimer);
+    markerEl.classList.remove('is-visible');
+
     if (typeof latitude !== 'number' || typeof longitude !== 'number') {
-      markerEl.style.removeProperty('--marker-x');
-      markerEl.style.removeProperty('--marker-y');
+      mapEl.style.setProperty('--map-zoom', '100%');
+      mapEl.style.setProperty('--map-focus-x', '50%');
+      mapEl.style.setProperty('--map-focus-y', '50%');
+      globeEl.style.setProperty('--marker-x', '50%');
+      globeEl.style.setProperty('--marker-y', '50%');
+      markerEl.classList.add('is-visible');
       return;
     }
 
@@ -73,13 +84,50 @@ const loadVisitorWelcome = async () => {
     const x = ((longitude + 180) / 360) * 100;
     const y = ((90 - latitude) / 180) * 100;
 
-    markerEl.style.setProperty('--marker-x', `${clamp(x, 4, 96)}%`);
-    markerEl.style.setProperty('--marker-y', `${clamp(y, 4, 96)}%`);
+    const markerX = clamp(x, 2, 98);
+    const markerY = clamp(y, 2, 98);
+
+    // Zoom map and move ping to center for a tighter location reveal.
+    const zoomPercent = 380;
+    const zoomRatio = zoomPercent / 100;
+
+    // Compute the background position that places markerX/markerY under center (50%, 50%).
+    const focusX = clamp((((markerX / 100) * zoomRatio) - 0.5) / (zoomRatio - 1) * 100, 0, 100);
+    const focusY = clamp((((markerY / 100) * zoomRatio) - 0.5) / (zoomRatio - 1) * 100, 0, 100);
+
+    globeEl.style.setProperty('--marker-x', `${markerX}%`);
+    globeEl.style.setProperty('--marker-y', `${markerY}%`);
+
+    mapEl.style.setProperty('--map-zoom', '100%');
+    mapEl.style.setProperty('--map-focus-x', '50%');
+    mapEl.style.setProperty('--map-focus-y', '50%');
+    // Force reflow so the next background transition animates as a separate state.
+    // eslint-disable-next-line no-unused-expressions
+    globeEl.offsetHeight;
+
+    setTimeout(() => {
+      mapEl.style.setProperty('--map-zoom', `${zoomPercent}%`);
+      mapEl.style.setProperty('--map-focus-x', `${focusX}%`);
+      mapEl.style.setProperty('--map-focus-y', `${focusY}%`);
+      globeEl.style.setProperty('--marker-x', '50%');
+      globeEl.style.setProperty('--marker-y', '50%');
+    }, 450);
+
+    // Reveal ping after hold + map animation completes.
+    markerRevealTimer = setTimeout(() => {
+      markerEl.classList.add('is-visible');
+    }, 3350);
   };
 
   const setVisitorState = ({ message, location, latitude, longitude }) => {
     messageEl.textContent = message;
-    locationEl.textContent = location;
+    if (location) {
+      locationEl.textContent = location;
+      locationEl.style.display = '';
+    } else {
+      locationEl.textContent = '';
+      locationEl.style.display = 'none';
+    }
     setLocationMarker(latitude, longitude);
   };
 
@@ -107,14 +155,14 @@ const loadVisitorWelcome = async () => {
     if (!locationLabel) {
       setVisitorState({
         message: 'A fresh browser just landed here.',
-        location: 'Location unavailable, but the visit still counts.',
+        location: '',
       });
       return;
     }
 
     setVisitorState({
-      message: `Signal received from ${locationLabel}.`,
-      location: `Waving hello to ${data.city || data.region || data.country}!`,
+      message: `Welcome from ${locationLabel}!`,
+      location: '',
       latitude: Number(data.latitude),
       longitude: Number(data.longitude),
     });
@@ -122,7 +170,7 @@ const loadVisitorWelcome = async () => {
     console.info('Visitor welcome message unavailable.', error);
     setVisitorState({
       message: 'A fresh browser just landed here.',
-      location: 'Location unavailable, but the visit still counts.',
+      location: '',
     });
   }
 };

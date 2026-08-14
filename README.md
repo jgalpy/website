@@ -1,48 +1,48 @@
-# Personal Portfolio Website
+# Julian Galperin - Portfolio
 
-A personal website showcasing resume and contact information, built with plain HTML, CSS, and JavaScript with no build tools or frameworks required.
+Personal website and resume, built with plain HTML, CSS, and JavaScript.
 
-## Structure
+Live site: https://jgalpy.github.io/website/
 
-```
-index.html   – Main page (hero, about, resume, contact)
-styles.css   – All styles (responsive, dark-mode)
-script.js    – Active nav highlighting + analytics tracking
-```
+## What's in this repo
 
-## Running locally
+- `index.html`: page structure and content
+- `styles.css`: styling and responsive layout
+- `script.js`: navigation behavior, visitor map animation, and analytics events
+- `assets/earth-satellite.jpg`: map texture used in the hero visitor card
 
-Open `index.html` directly in a browser, or serve with any static file server:
+## Features
+
+- Resume-focused personal site (About, Resume, Contact)
+- Animated visitor map card in the hero section
+- Google Analytics 4 integration
+- Custom `contact_click` event tracking for email and LinkedIn links
+- No frameworks or build tooling
+
+## Run locally
 
 ```bash
-npx serve .
-# or
-python3 -m http.server
+python3 -m http.server 8000
 ```
 
-## Google Analytics
+Then open `http://localhost:8000`.
 
-The site is prepared for Google Analytics 4, but tracking is disabled until you add your Measurement ID.
+## Analytics
 
-1. Create a GA4 property in Google Analytics.
-2. Go to Admin > Data Streams > Web.
-3. Copy your Measurement ID, which looks like `G-XXXXXXXXXX`.
-4. Replace `G-XXXXXXXXXX` at the top of `script.js` with your real ID.
-5. Push the change to GitHub Pages.
+This site uses Google Analytics 4.
 
-### Where to view metrics
+- Measurement ID is configured in `script.js`.
+- `contact_click` fires when visitors click email or LinkedIn links.
+- Localhost runs with GA debug mode enabled.
 
-1. Realtime: confirm current visitors and local test traffic.
-2. Reports snapshot: high-level traffic overview.
-3. Reports > User attributes > Demographic details: geography by country and region.
-4. Reports > Engagement > Events: custom `contact_click` event counts for email and LinkedIn clicks.
+### View analytics
 
-### Testing on localhost
+- Realtime: active visitors and current traffic
+- DebugView: local testing and event validation
+- Engagement > Events: `contact_click` counts
+- User attributes > Demographic details: country/region breakdown
 
-When the site runs on `localhost` or `127.0.0.1`, GA4 is configured with debug mode enabled automatically.
+## Privacy note
 
-1. Start the site locally.
-2. Open the site in your browser.
-3. Open Google Analytics and go to Admin > DebugView or Reports > Realtime.
-4. Click the email or LinkedIn links.
-5. Confirm that `contact_click` events appear with `contact_method` set to `email` or `linkedin`.
+- The site uses GA4 for aggregate usage metrics.
+- The visitor map card uses an IP geolocation API (`ipwho.is`) to show approximate location in the hero animation.
