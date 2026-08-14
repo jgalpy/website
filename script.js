@@ -8,6 +8,11 @@ const initAnalytics = () => {
     return false;
   }
 
+  // If gtag is already present (e.g., inline snippet in <head>), reuse it.
+  if (typeof window.gtag === 'function') {
+    return true;
+  }
+
   window.dataLayer = window.dataLayer || [];
   window.gtag = function gtag() {
     window.dataLayer.push(arguments);
