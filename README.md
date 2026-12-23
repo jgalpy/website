@@ -14,7 +14,7 @@ Then open `http://localhost:8000`. Local visits are not counted in analytics.
 
 ## Contact form
 
-Messages are sent through [Web3Forms](https://web3forms.com). Set `WEB3FORMS_KEY` in `script.js` to turn the form on. While it is empty, the page shows only the email address.
+Messages are sent through [Web3Forms](https://web3forms.com). `WEB3FORMS_KEY` in `script.js` is a public access key. If it is empty, the page shows only the email address.
 
 ## Analytics
 

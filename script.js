@@ -1,6 +1,6 @@
 // Free key from https://web3forms.com. It only allows sending to the inbox it
-// was created for. While it is empty, the page shows the email address instead of the form.
-const WEB3FORMS_KEY = '';
+// was created for. If it is empty, the page shows the email address instead of the form.
+const WEB3FORMS_KEY = '2e621687-83e3-4dff-92d5-4833a297209e';
 
 const track = (name, params) => {
   if (typeof window.gtag === 'function') window.gtag('event', name, params);
