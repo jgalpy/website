@@ -1,407 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal website — projects, resume, and contact." />
-  <title>My Portfolio</title>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-97DDMNKXST"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-97DDMNKXST');
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julian Galperin | Senior Software Engineer</title>
+<meta name="description" content="Julian Galperin is a senior software engineer in New York City who builds internal platforms and automation. Experience at Capital One and Amazon Web Services.">
+<link rel="canonical" href="https://jgalpy.github.io/website/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jgalpy.github.io/website/">
+<meta property="og:title" content="Julian Galperin | Senior Software Engineer">
+<meta property="og:description" content="Internal platforms and automation at Capital One and Amazon Web Services, plus WorkoutApp for iPhone and Apple Watch.">
+<meta property="og:image" content="https://jgalpy.github.io/website/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Analytics. Keep this in the head: Search Console uses it to verify ownership. -->
+<script>
+  // Don't count local testing. This has to run before gtag loads.
+  if (['localhost', '127.0.0.1', ''].includes(location.hostname)) window['ga-disable-G-97DDMNKXST'] = true;
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-97DDMNKXST"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-97DDMNKXST');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- ===== Navigation ===== -->
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <div class="container nav__inner">
-      <a href="#hero" class="nav__logo">Home</a>
-      <ul class="nav__links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- ===== Hero ===== -->
-  <section id="hero" class="hero">
-    <div class="container">
-      <div class="hero__layout">
-        <div class="hero__content">
-          <h1 class="hero__title">
-            Julian <span class="highlight">Galperin</span>
-          </h1>
-          <p class="hero__subtitle">
-            Software engineer in New York City with experience building reliable
-            full-stack systems, internal platforms, and cloud tooling across
-            Capital One and Amazon Web Services.
-          </p>
-        </div>
-
-        <aside class="visitor-card" aria-live="polite">
-          <p class="visitor-card__eyebrow">Live visitor ping</p>
-          <div class="visitor-card__globe-wrap">
-            <div id="visitor-globe" class="visitor-globe" aria-hidden="true">
-              <div id="visitor-map" class="visitor-globe__map">
-              </div>
-              <div id="visitor-marker" class="visitor-globe__marker"></div>
-              <div class="visitor-globe__ring visitor-globe__ring--outer"></div>
-              <div class="visitor-globe__ring visitor-globe__ring--inner"></div>
-              <div class="visitor-globe__core"></div>
-            </div>
-          </div>
-          <p id="visitor-message" class="visitor-card__message">Checking where you're visiting from...</p>
-          <p id="visitor-location" class="visitor-card__location">Location lookup in progress.</p>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== About ===== -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Who I Am</p>
-        <h2 class="section-title">About <span>Me</span></h2>
-      </div>
-
-      <div class="about__grid">
-        <div class="about__text">
-          <p>
-            I'm a software engineer based in New York City with experience building
-            full-stack systems, internal platforms, and web applications at
-            Capital One and Amazon Web Services. My work has spanned Java,
-            Python, TypeScript, React, Angular, and AWS.
-          </p>
-          <p>
-            I focus on solving high-leverage problems: automating manual work,
-            improving reliability, scaling internal tooling, and making complex
-            systems easier for engineers and business teams to use. I'm currently
-            at Capital One, and before that I worked on AWS contract tooling that
-            supported a large share of AWS revenue.
-          </p>
-          <p>
-            Outside of work, I enjoy running, lifting, and playing beach
-            volleyball.
-          </p>
-
-          <div class="about__skills">
-            <h3>Technologies I work with</h3>
-            <div class="skills-grid">
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">TypeScript</span>
-              <span class="skill-tag">React</span>
-              <span class="skill-tag">Angular</span>
-              <span class="skill-tag">AWS</span>
-              <span class="skill-tag">CloudWatch</span>
-              <span class="skill-tag">HTML/CSS</span>
-              <span class="skill-tag">C/C++</span>
-              <span class="skill-tag">Swift</span>
-              <span class="skill-tag">Firebase</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about__stats">
-          <div class="stat-card">
-            <div class="stat-card__number">7+</div>
-            <div class="stat-card__label">Years of Experience</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-card__number">4</div>
-            <div class="stat-card__label">Companies Worked At</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-card__number">1</div>
-            <div class="stat-card__label">AWS Certification</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-card__number">3+</div>
-            <div class="stat-card__label">Major Cities Lived In</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Resume ===== -->
-  <section id="resume">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">My Background</p>
-        <h2 class="section-title">Resume</h2>
-      </div>
-
-      <div class="resume-layout">
-
-        <!-- Sidebar -->
-        <aside>
-          <div class="resume-section">
-            <h3>Contact</h3>
-            <ul class="resume-contact-list">
-              <li>
-                <span class="icon">✉</span>
-                <a href="mailto:julian.galperin@gmail.com">julian.galperin@gmail.com</a>
-              </li>
-              <li>
-                <span class="icon">💼</span>
-                <a href="https://www.linkedin.com/in/julian-galperin/" target="_blank" rel="noopener">linkedin.com/in/julian-galperin</a>
-              </li>
-              <li>
-                <span class="icon">📍</span>
-                <span>New York City, NY</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="resume-section">
-            <h3>Education</h3>
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">B.S.E. in Computer Science</div>
-              </div>
-              <div class="resume-entry__subtitle">University of Michigan, Ann Arbor</div>
-            </div>
-            <div class="resume-entry">
-              <div class="resume-entry__title">AWS Solutions Architect Associate</div>
-              <div class="resume-entry__subtitle">Certification</div>
-            </div>
-          </div>
-
-          <div class="resume-section">
-            <h3>Skills</h3>
-            <div class="skills-grid">
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">TypeScript</span>
-              <span class="skill-tag">React</span>
-              <span class="skill-tag">Angular</span>
-              <span class="skill-tag">AWS</span>
-              <span class="skill-tag">Firebase</span>
-              <span class="skill-tag">HTML/CSS</span>
-              <span class="skill-tag">C/C++</span>
-              <span class="skill-tag">Swift</span>
-            </div>
-          </div>
-        </aside>
-
-        <!-- Main content -->
-        <div>
-          <div class="resume-section">
-            <h3>Experience</h3>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Software Engineer</div>
-                <div class="resume-entry__date">Oct 2024 – Present</div>
-              </div>
-              <div class="resume-entry__subtitle">Capital One</div>
-            </div>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Software Engineer</div>
-                <div class="resume-entry__date">Feb 2022 – Oct 2024</div>
-              </div>
-              <div class="resume-entry__subtitle">Amazon Web Services</div>
-              <ul class="resume-entry__bullets">
-                <li>Designed and deployed full-stack features for an internal AWS contract tool supporting 60% of AWS revenue, saving sales teams 1000+ hours annually.</li>
-                <li>Identified 17 reliability and resilience improvements in the contract tooling backend, built the roadmap, influenced prioritization, and delegated execution across the team.</li>
-                <li>Designed a deployment procedure that reduced preparation time by 33% and lowered deployment risk, then helped other teams optimize seven more deployment workflows.</li>
-                <li>Proactively identified a data deficiency that could have led to incorrect AWS contracts and collaborated across teams to resolve it efficiently.</li>
-                <li>Created metrics, alarms, and dashboards in Amazon CloudWatch to speed up issue detection and support more data-driven engineering decisions.</li>
-                <li>Mentored two new hires and coached three teammates into the on-call rotation for faster, more reliable production response.</li>
-              </ul>
-            </div>
-
-            <div class="resume-entry">
-              <div class="resume-entry__header">
-                <div class="resume-entry__title">Software Engineer</div>
-                <div class="resume-entry__date">Aug 2019 – Jan 2022</div>
-              </div>
-              <div class="resume-entry__subtitle">Capital One</div>
-              <ul class="resume-entry__bullets">
-                <li>Designed and implemented failover automation for specific applications and AWS dependencies, reducing non-database failover times by 35%.</li>
-                <li>Built a multithreaded script using REST APIs that increased throughput from 3.6k to 432k API calls per hour for internal system accuracy testing.</li>
-                <li>Designed and built an AWS Lambda integration with the Adobe Target API to automate A/B test creation, saving 120+ developer hours per year.</li>
-                <li>Built modular Angular web components for the Capital One home page and a dynamic data solution tied to an internal card API.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Projects ===== -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Featured Build</p>
-        <h2 class="section-title">WorkoutApp <span>Project</span></h2>
-        <p class="projects__why">
-          I built WorkoutApp because existing fitness apps never gave me the
-          lift history depth I wanted, and I wanted a fun, social way to stay
-          competitive with friends who train.
-        </p>
-        <div class="projects__stack" aria-label="WorkoutApp tech stack">
-          <span class="project-tag">Swift</span>
-          <span class="project-tag">SwiftData</span>
-          <span class="project-tag">Firestore</span>
-          <span class="project-tag">Firebase Functions</span>
-          <span class="project-tag">Strava API</span>
-          <span class="project-tag">Deep Linking</span>
-        </div>
-      </div>
-
-      <h3 class="projects-subheading">Usage Stats</h3>
-      <div class="projects-stats" aria-label="WorkoutApp usage stats">
-        <div class="project-stat">
-          <div class="project-stat__number">864</div>
-          <div class="project-stat__label">Workouts Logged</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">15</div>
-          <div class="project-stat__label">Years of Cumulative Workout History Stored</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">6</div>
-          <div class="project-stat__label">Real Friend Downloads</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">4</div>
-          <div class="project-stat__label">Monthly Users</div>
-        </div>
-      </div>
-
-      <h3 class="projects-subheading">Tech Stats</h3>
-      <div class="projects-tech-stats" aria-label="WorkoutApp tech footprint stats">
-        <div class="project-stat">
-          <div class="project-stat__number">16</div>
-          <div class="project-stat__label">Firebase Cloud Functions</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">6</div>
-          <div class="project-stat__label">Core Stack Technologies</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">3</div>
-          <div class="project-stat__label">Data Layers (Local, Cloud, Functions)</div>
-        </div>
-        <div class="project-stat">
-          <div class="project-stat__number">2</div>
-          <div class="project-stat__label">Integration Surfaces (Strava, Deep Links)</div>
-        </div>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project-card project-card--summary">
-          <div class="project-card__header">
-            <div class="project-card__icon">💪</div>
-            <div class="project-card__links">
-              <span>iOS · Swift</span>
-            </div>
-          </div>
-          <h3 class="project-card__title">Summary</h3>
-          <p class="project-card__description">
-            WorkoutApp is a social fitness iOS app built for real-world
-            training consistency and social accountability.
-          </p>
-          <ul class="resume-entry__bullets">
-            <li>Create and manage custom workout routines.</li>
-            <li>Generate progressive-overload training plans built to adapt over time.</li>
-            <li>Log workouts set-by-set and track lift performance over time.</li>
-            <li>Use a dedicated Apple Watch app that works while away from iPhone.</li>
-            <li>Share workouts with friends through a social feed.</li>
-            <li>Compare progress with friends in a friendly, motivating way.</li>
-            <li>Support likes, comments, follows, and friend interactions.</li>
-          </ul>
-        </article>
-
-        <article class="project-card project-card--deep-dive">
-          <div class="project-card__header">
-            <div class="project-card__icon">🧠</div>
-            <div class="project-card__links">
-              <span>Architecture Deep Dive</span>
-            </div>
-          </div>
-          <h3 class="project-card__title">Technical Deep Dive</h3>
-          <p class="project-card__description">
-            WorkoutApp was designed as a full product experience, not just an
-            exercise logger. Local-first persistence is handled with SwiftData,
-            while Firestore stores social and cloud data. Firebase Cloud
-            Functions handle feed fan-out, workout deletion cleanup, and
-            follow-related consistency logic to keep user data reliable across
-            social interactions. The app also supports Strava sync, deep-link
-            navigation, and a dedicated Apple Watch experience that can operate
-            when users are away from their iPhone.
-          </p>
-          <ul class="resume-entry__bullets">
-            <li>Offline-first architecture using SwiftData for dependable local usage.</li>
-            <li>Firestore-backed cloud data model for social activity and workout state.</li>
-            <li>Cloud Functions for fan-out and data hygiene across followers and feeds.</li>
-            <li>Social product features: feed, follows, likes, comments, and workout sharing.</li>
-            <li>Product-minded reliability decisions to support real-world training consistency.</li>
-          </ul>
-
-          <div class="project-architecture">
-            <h4 class="project-architecture__title">Architecture Diagram</h4>
-            <p class="project-architecture__caption">Architectural diagram coming soon.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Contact ===== -->
-  <section id="contact">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-eyebrow">Get In Touch</p>
-        <h2 class="section-title">Contact <span>Me</span></h2>
-      </div>
-
-      <div class="contact__grid">
-        <div class="contact__info">
-          <p>
-            If you'd like to connect about engineering, product ideas, or my
-            experience across Capital One and AWS, feel free to reach out by
-            email or LinkedIn.
-          </p>
-          <div class="contact__links">
-            <a href="mailto:julian.galperin@gmail.com" class="contact__link">
-              <span class="icon">✉</span> julian.galperin@gmail.com
-            </a>
-            <a href="https://www.linkedin.com/in/julian-galperin/" target="_blank" rel="noopener" class="contact__link">
-              <span class="icon">💼</span> linkedin.com/in/julian-galperin
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Footer ===== -->
-  <footer class="footer">
-    <div class="container">
-      <p>Designed &amp; built by <strong>Julian Galperin</strong> · <span id="year"></span></p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <script src="script.js"></script>
+<header><div class="w"><a href="#top"><b>Julian Galperin</b></a><nav aria-label="Main"><a href="#work">Experience</a><a href="#app">Project</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="w"><h1>Julian Galperin</h1>
+<p>Senior software engineer in New York City. I build internal platforms and automation that keep large systems running. Currently at Capital One, previously at Amazon Web Services.</p>
+<div class="btns"><a class="b p" href="#contact">Get in touch</a><a class="b" href="https://www.linkedin.com/in/julian-galperin/">LinkedIn</a><a class="b" href="https://github.com/jgalpy">GitHub</a></div></div>
+<div class="time"><div class="w bar"><div><b>Capital One</b><span>Aug 2019 – Jan 2022</span></div><div><b>Amazon Web Services</b><span>Feb 2022 – Sep 2024</span></div><div><b>Capital One</b><span>Oct 2024 – present</span></div></div></div></div>
+<section id="work"><div class="w two"><div><h2>Experience</h2><p class="mut" style="margin-top:16px">Java, Python, TypeScript, Go, C++, C, Swift</p><p class="mut" style="margin-top:16px">React, Angular, AWS, Databricks, Firebase</p><p class="mut" style="margin-top:16px">B.S.E. in Computer Science, University of Michigan</p><p class="mut" style="margin-top:16px">AWS Solutions Architect Associate</p></div><div>
+<div class="job"><h3>Senior Software Engineer, Capital One</h3><span class="mut">Oct 2024 – present</span><ul><li>Designed and led automated disaster recovery for the Databricks platform used by 20,000+ people, cutting failover from more than 24 hours to under 15 minutes.</li><li>Built an LLM-powered Slack assistant with read-only access to production data. Over four months it answered about 84% of questions that would have gone to on-call engineers.</li><li>Won an internal AI hackathon with an access-review system that has since processed 5,000+ requests from 1,000+ employees.</li><li>Rebuilt the pipeline that provisions access for 20,000+ Databricks users around a shared, tested library.</li><li>Trained two partner teams to run production on-call, growing the rotation from 2 engineers to 11.</li></ul></div>
+<div class="job"><h3>Software Engineer, Amazon Web Services</h3><span class="mut">Feb 2022 – Sep 2024</span><ul><li>Automated parts of the contract tool used by the global AWS sales team for contracts tied to about 60% of AWS revenue, saving 1,000+ hours a year.</li><li>Owned a Java and React feature that put milestone approval links directly in the deal page, reusing an existing data flow instead of adding an API.</li><li>Identified 41 reliability improvements in a service review, secured priority for 17, then built the roadmap and delegated the work.</li><li>Redesigned a deployment procedure to cut preparation time by 33%, and improved seven more across teams.</li></ul></div>
+<div class="job"><h3>Software Engineer, Capital One</h3><span class="mut">Aug 2019 – Jan 2022</span><ul><li>Built failover for individual applications and their AWS dependencies, cutting non-database failover times by 35%.</li><li>Automated A/B test creation with AWS Lambda and the Adobe Target API, saving 120+ developer hours a year.</li></ul></div>
+</div></div></section>
+<section id="app"><div class="w"><h2>WorkoutApp</h2><p class="lead">An iPhone and Apple Watch app for logging lifts and training with friends. I built it because the apps I tried didn't show enough of my lifting history, and I wanted a way to stay competitive with friends who train.</p>
+<div class="fig"><div><b>864</b><span>workouts logged</span></div><div><b>4</b><span>monthly users</span></div><div><b>16</b><span>Cloud Functions</span></div><div><b>~400</b><span>automated tests</span></div></div>
+<p class="mut asof">Usage as of August 2026.</p>
+<div class="arch"><h3>How a workout reaches a friend's feed</h3><div class="flow"><div class="n"><b>Watch or iPhone</b>Log each set, with or without signal</div><i>→</i><div class="n"><b>SwiftData</b>Saved on the phone first, no account needed</div><i>→</i><div class="n"><b>Firestore</b>Published once you are signed in</div><i>→</i><div class="n k"><b>Cloud Function</b>Copies it into each follower's feed</div></div></div>
+<h3>Engineering decisions</h3><div class="dec">
+<div><h3>Build feeds when someone posts</h3><p class="mut">Querying every followed account on each open gets slower as you follow more people. Instead, a Firestore trigger copies a summary of each new workout into every follower's feed. Opening the feed is then one query, sorted by date and paged with a cursor.</p><p><b>Trade-off:</b> Writes grow with follower count, and data is duplicated. That suits friend groups. An account with a huge following would need queued fan-out, or its posts read at query time.</p></div>
+<div><h3>Make feed writes safe to repeat</h3><p class="mut">Firestore can deliver the same trigger event more than once. Each feed item's ID combines the owner and workout IDs, so a repeated event writes to the same document instead of posting twice.</p><p><b>Trade-off:</b> The ID scheme is now part of the data model. Updates and deletes rely on it to address each follower's copy directly, so changing it would mean a migration.</p></div>
+<div><h3>Store counts with each post</h3><p class="mut">Like and comment counts live on the workout and on every feed copy, so the feed never counts records to draw a post. Atomic increments keep simultaneous likes from overwriting each other.</p><p><b>Trade-off:</b> One like fans out to every follower's copy, and increments aren't safe to repeat, so a duplicate event can drift a count. The fix would be recording processed event IDs.</p></div>
+<div><h3>Give the server ownership of feed data</h3><p class="mut">Deleting a workout used to clean up feeds from the phone, and a crash partway could leave stale posts behind. Cloud Functions now handle deletes, remove posts after an unfollow, and add the latest 50 workouts after a follow. Security rules stop clients from creating or editing feed items.</p><p><b>Trade-off:</b> Feeds are eventually consistent. A deleted workout can stay visible for a moment while the cleanup runs in batches.</p></div>
+<div><h3>Enforce unique usernames without a unique constraint</h3><p class="mut">Firestore can't enforce uniqueness on a field. The normalized username is the ID of its own document, and one transaction checks it, claims it, and updates the profile. Two people can't win the same name.</p><p><b>Trade-off:</b> It adds a second collection that has to stay in step with profiles, and claiming a name requires a connection.</p></div>
+<div><h3>Save locally, then publish</h3><p class="mut">Gyms have poor signal, so SwiftData on the phone holds the working copy and publishing is a separate step. Workouts keep the same ID on the phone and in the cloud, so publishing again updates the existing record. The first sign-in uploads history logged without an account.</p><p><b>Trade-off:</b> This isn't live multi-device sync. Automatic restore only fills an empty phone, which avoids overwriting local history but leaves merging two active devices unsolved.</p></div></div></div></section>
+<section id="contact"><div class="w two"><div><h2>Get in touch</h2><p class="mut" style="margin-top:16px"><span id="form-intro" hidden>Send a note here, or email</span><span id="email-intro">Email</span> <a href="mailto:julian.galperin@gmail.com">julian.galperin@gmail.com</a>.</p></div>
+<form id="contact-form" hidden>
+<label for="f-name">Name<input id="f-name" name="name" autocomplete="name" maxlength="100" required></label>
+<label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></label>
+<label for="f-msg">Message<textarea id="f-msg" name="message" rows="5" maxlength="5000" required></textarea></label>
+<input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Send message</button>
+<p id="form-status" role="status"></p>
+</form></div></section>
+</main><footer><div class="w">Julian Galperin, New York City</div></footer>
+<script src="script.js"></script>
 </body>
 </html>
